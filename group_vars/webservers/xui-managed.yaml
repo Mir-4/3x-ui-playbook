@@ -111,7 +111,7 @@ xui_managed_inbounds:
           serverNames:
             - "{{ xui_reality_domain }}"
           privateKey: "{{ xui_reality_private_key }}"
-          minClient: "1.8.2"
+          minClientVer: "1.8.2"
           maxClient: ""
           maxTimediff: 0
           shortIds: "{{ xui_reality_short_ids }}"
